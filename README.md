@@ -3,11 +3,11 @@
 
 ## Education
 
-[2024~Present] Georgia Tech - M.S. in Computer Science
+[2024~Present] Georgia Institute of Technology - M.S. in Computer Science
 
 [2016~2022] Seoul National University - B.A. in Psychology
 
-## Experiences
+## Work Experience
 
 [2025~Present] Researcher ([@CCS-Lab](https://github.com/CCS-Lab))
 <!-- Social Science Researcher, Researcher at Seoul National University -->
@@ -17,17 +17,21 @@
 
 [2022] Backend Crew ([@woowacourse](https://github.com/woowacourse))
 
+## Open Source
+
+[hBayesDM](https://github.com/CCS-Lab/hBayesDM): Computational modeling library for Hierarchical Bayesian analysis
+
+[adopy](https://github.com/adopy/adopy): Adaptive Design Optimization library for experimental tasks
+
+[@kubernetes](https://github.com/kubernetes): DevOps tool for container orchestration ([contribution](https://contribcard.clotributor.dev/bugoverdose))
+
 ## Presentations
 
 [10 min TechTalk] Jeong's REST API: [Youtube video](https://www.youtube.com/watch?v=Nxi8Ur89Akw) (Korean)
 
 [Golang Korea] Object Oriented Go: [PPT](./정진우_Object_Oriented_Go.pdf)
 
-## Open Source
-
-[@adopy](https://github.com/adopy) - Maintainer
-
-[@kubernetes](https://github.com/kubernetes) - Member ([contribution card](https://contribcard.clotributor.dev/bugoverdose))
+![Github stats](https://github-readme-stats-2au6xwid3-bugoverdose.vercel.app/api?username=bugoverdose&count_private=true&show_icons=true)
 
 <!--
 ## Toy Projects
@@ -56,8 +60,6 @@
 - Simple command line application buit with Rust.
 - [Check the Doc & Download for Mac](https://github.com/bugoverdose/grep-rs)
 -->
-![Github stats](https://github-readme-stats-2au6xwid3-bugoverdose.vercel.app/api?username=bugoverdose&count_private=true&show_icons=true)
-
 <!--
 <a href="https://www.gitanimals.org/">
       <img
