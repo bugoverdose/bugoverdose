@@ -7,6 +7,8 @@
 
 [2016~2022] Seoul National University - B.A. in Psychology
 
+<!-- [2013~2016] Daewon Foreign Language High School - English Major (Chinese Minor) -->
+
 ## Work Experience
 
 [2025~Present] Researcher ([@CCS-Lab](https://github.com/CCS-Lab))
@@ -25,6 +27,7 @@
 
 [@kubernetes](https://github.com/kubernetes): DevOps tool for container orchestration ([contribution](https://contribcard.clotributor.dev/bugoverdose))
 
+<!-- 
 ## Presentations
 
 [10 min TechTalk] Jeong's REST API: [Youtube video](https://www.youtube.com/watch?v=Nxi8Ur89Akw) (Korean)
@@ -32,6 +35,7 @@
 [Golang Korea] Object Oriented Go: [PPT](./정진우_Object_Oriented_Go.pdf)
 
 ![Github stats](https://github-readme-stats-2au6xwid3-bugoverdose.vercel.app/api?username=bugoverdose&count_private=true&show_icons=true)
+-->
 
 <!--
 ## Toy Projects
