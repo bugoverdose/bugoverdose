@@ -21,6 +21,10 @@
 
 ## Open Source
 
+[CrosswalkEnv](https://github.com/crosswalk-task/CrosswalkEnv): Gymnasium environment for risky decision-making tasks
+
+[CrosswalkWebEnv](https://github.com/crosswalk-task/CrosswalkWebEnv): npm package for the web version of CrosswalkEnv
+
 [hBayesDM](https://github.com/CCS-Lab/hBayesDM): Computational modeling library for Hierarchical Bayesian analysis
 
 [adopy](https://github.com/adopy/adopy): Adaptive Design Optimization library for experimental tasks
