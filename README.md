@@ -11,8 +11,7 @@
 
 ## Work Experience
 
-[2025~Present] Researcher ([@CCS-Lab](https://github.com/CCS-Lab))
-<!-- Social Science Researcher, Researcher at Seoul National University -->
+[2025~2026] Researcher ([@CCS-Lab](https://github.com/CCS-Lab))
 
 [2023~2025] Game Server & DevOps Engineer
 <!-- [2023~2025] [@devsisters](https://github.com/devsisters) - [CookieRun](https://game.devsisters.com/en/cookierun/) Game Server & DevOps Engineer  -->
