@@ -1,21 +1,29 @@
+Visit my [personal website](https://bugoverdose.github.io/) for details.
+
+<!-- 
+
 [![Dev Blog Badge](http://img.shields.io/badge/-Dev%20blog-000000?style=flat-square&logo=github)](https://bugoverdose.github.io/) 
 [![Linkedin Badge](https://img.shields.io/badge/-LinkedIn-blue?style=flat-square&logo=Linkedin&logoColor=white)](https://www.linkedin.com/in/jinwoo-jeong-ab284420b/)
 
+-->
+
+<!-- 
 ## Education
 
-[2024~Present] Georgia Institute of Technology - M.S. in Computer Science
+[2024~2027] Georgia Institute of Technology - M.S. in Computer Science
 
 [2016~2022] Seoul National University - B.A. in Psychology
-
+-->
 <!-- [2013~2016] Daewon Foreign Language High School - English Major (Chinese Minor) -->
 
+<!-- 
 ## Work Experience
 
 [2025~2026] Researcher at SNU
 
-[2023~2025] Game Server & DevOps Engineer
+[2023~2025] Game Server & DevOps Engineer -->
 <!-- [2023~2025] [@devsisters](https://github.com/devsisters) - [CookieRun](https://game.devsisters.com/en/cookierun/) Game Server & DevOps Engineer  -->
-
+<!--
 [2022] Backend Crew ([@woowacourse](https://github.com/woowacourse))
 
 ## Open Source
@@ -29,6 +37,9 @@
 [adopy](https://github.com/adopy/adopy): Adaptive Design Optimization library for experimental tasks
 
 [@kubernetes](https://github.com/kubernetes): DevOps tool for container orchestration ([contribution](https://contribcard.clotributor.dev/bugoverdose))
+
+
+-->
 
 <!-- 
 ## Presentations
