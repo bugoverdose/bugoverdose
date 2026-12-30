@@ -1,4 +1,10 @@
-[Personal Website](https://bugoverdose.github.io/)
+**Website:** https://bugoverdose.github.io/
+
+<!-- 
+Visit my [website](https://bugoverdose.github.io/)
+
+Visit my website: https://bugoverdose.github.io/
+-->
 
 <!-- 
 
