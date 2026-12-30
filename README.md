@@ -1,4 +1,4 @@
-Visit my [personal website](https://bugoverdose.github.io/) for details.
+[Personal Website](https://bugoverdose.github.io/)
 
 <!-- 
 
